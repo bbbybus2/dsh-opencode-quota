@@ -1,0 +1,4 @@
+# OpenCode Go quota badge for the session header.
+- insert:
+    - id: opencode-quota
+      name: dsh-opencode-quota
